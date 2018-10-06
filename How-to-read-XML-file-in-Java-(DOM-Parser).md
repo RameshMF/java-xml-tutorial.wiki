@@ -8,7 +8,7 @@ In short, it turns an XML file into DOM or Tree structure, and we have to traver
 ## Program Development Steps 
 1. Input users.xml File(XML file we will read)
 2. Create User class (populate XML data into User object)
-3. Java DOM Parser to Read XML File in Java 
+3. Program to Read XML File in Java using Java DOM Parser
 
 ## 1. Input users.xml File(XML file we will read)
 Here is the XML file that will be read in this program.
@@ -99,7 +99,7 @@ public class User {
     }
 }
 ```
-## 3. Java DOM Parser to Read XML File in Java 
+## 3. Program to Read XML File in Java using Java DOM Parser 
 Here is the java program that uses DOM Parser to read and parse XML file to get the list of User object.
 ```java
 package net.javaguides.javaxmlparser.dom;
