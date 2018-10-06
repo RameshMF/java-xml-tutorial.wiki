@@ -2,15 +2,15 @@ In this article, we will learn how to convert XML to Java object using Java Arch
 
 Java Architecture for XML Binding (JAXB) is a Java standard that defines how Java objects are converted from and to XML. It uses a standard set of mappings.
 
-In JAXB term Converting XML to Java Object is called JAXB Unmarshalling. JAXB API provides the UnMarshaller interface, we can unmarshal(read) the object into xml document.
+In JAXB term Converting XML to Java Object is called JAXB Unmarshalling. JAXB API provides the UnMarshaller interface, we can unmarshal(read) the object into XML document.
 
-Let's see the steps to convert XML document into java object.
+Let's see the steps to convert XML document into Java object.
 
-Create POJO or bind the schema and generate the classes
-Create the JAXBContext object
-Create the Unmarshaller objects
-Call the unmarshal method
-Use getter methods of POJO to access the data
+* Create POJO or bind the schema and generate the classes
+* Create the JAXBContext object
+* Create the Unmarshaller objects
+* Call the unmarshal method
+* Use getter methods of POJO to access the data
 ## Unmarshaller example: Converting XML document into Java object
 ### XML Document
 Here is XML file that we are going to convert to Java Object:
