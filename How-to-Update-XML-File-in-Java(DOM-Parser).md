@@ -1,6 +1,6 @@
 In this article, we will learn how to update or modify existing XML file in Java using DOM Parser.
 
-We will update the existing XML file with the following operations:
+We want to change following for every User element in the XML.
 
 1. Add a new element
 1. Update existing element value
@@ -8,7 +8,7 @@ We will update the existing XML file with the following operations:
 
 ## Program Development Steps
 1. Existing users.xml File
-2. Program to Update Existing XML File using DOM Parser
+2. Program to update existing XML file using DOM Parser
 3. Updated users.xml File
 
 ## 1. Existing users.xml File
