@@ -3,11 +3,10 @@ In this article, we will learn how to update or modify existing XML file in Java
 We will update the existing XML file with the following operations:
 
 1. Add a new element
-1. Update existing element attribute
 1. Update existing element value
 1. Delete existing element
 
-Program Development Steps
+## Program Development Steps
 1. Existing users.xml File
 2. Program to Update Existing XML File using DOM Parser
 3. Updated users.xml File
