@@ -37,6 +37,14 @@ Here is XML file that we are going to convert to Java Object:
 </ns2:bookstore>
 ```
 ## Create POJO classes and Add JAXB annotations
+Some basic and useful JAXB annotations are:
+
+1. @XmlRootElement: This is a must-have an annotation for the Object to be used in JAXB. It defines the root element for the XML content.
+1. @XmlType: It maps the class to the XML schema type. We can use it for ordering the elements in the XML.
+1. @XmlTransient: This will make sure that the Object property is not written to the XML.
+1. @XmlAttribute: This will create the Object property as an attribute.
+1. @XmlElement(name = “ABC”): This will create the element with name “ABC”
+
 ### Book POJO Class
 ```java
 package net.javaguides.javaxmlparser.jaxb;
