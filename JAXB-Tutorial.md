@@ -10,7 +10,7 @@ Let's familiar with terms like Marshalling and Unmarshalling.
 - JAXB Unmarshalling means Converting XML to Java Object.
 
 Two important JAXB classes are:
-- Unmarshaller class is used to convert XML to Java Object.
+- Unmarshaller interface is used to convert XML to Java Object.
 
 - JAXBContext class is the entry point for JAXB and provides methods to get marshaller and unmarshalled object.
 
