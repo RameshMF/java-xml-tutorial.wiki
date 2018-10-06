@@ -4,7 +4,7 @@ JDOM Document provides methods to easily create elements and attributes. XMLOutp
 
 For this example, we will create a list of the User element and then write it to an XML file.
 
-Program Development Steps
+## Development Process Steps
 1. The output create_jdom_users.xml File
 2. Program to create XML file in Java using JDOM Parser.
 
